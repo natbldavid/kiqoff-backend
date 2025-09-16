@@ -1,0 +1,101 @@
+﻿@model IEnumerable<KiqoffAppAPIs.Models.PlayerStat>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Appearances)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Starts)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Goals)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Assists)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.YellowCards)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.RedCards)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CleanSheets)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.LastCalculatedAt)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Competition)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Season)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Team)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.User)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Appearances)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Starts)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Goals)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Assists)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.YellowCards)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.RedCards)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CleanSheets)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.LastCalculatedAt)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Competition.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Season.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Team.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.User.Id)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

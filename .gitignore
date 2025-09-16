@@ -1,0 +1,37 @@
+# Build output
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+**/TestResults/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider/Resharper/IDE
+.idea/
+*.DotSettings.user
+
+# Coverage/analysis
+coverage/
+*.coverage
+*.coveragexml
+
+# Logs
+*.log
+
+# ASP.NET / secrets (keep main appsettings.json if it has non-secrets)
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+.env
+
+# SQL Server local DB files
+*.mdf
+*.ldf
+
+# OS cruft
+.DS_Store
+Thumbs.db
